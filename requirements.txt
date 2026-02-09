@@ -1,0 +1,6 @@
+fastapi
+sqlmodel
+python-dotenv
+uvicorn
+strawberry-graphql
+psycopg2-binary
